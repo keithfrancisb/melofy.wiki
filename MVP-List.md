@@ -1,4 +1,4 @@
-#### Spotify
+#### Melofy, clone app of Spotify
 1. New account creation, login, and guest/demo login
 2. A production README (you'll write this later)
 3. Hosting on Heroku
