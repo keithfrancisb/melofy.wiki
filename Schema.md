@@ -39,8 +39,8 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `name`            | integer   | not null, indexed, foreign key |
-| `description`     | string    | not null                       |             
+| `name`            | string    | not null                       |
+| `description`     | string    |                                |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
