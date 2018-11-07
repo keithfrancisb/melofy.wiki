@@ -7,5 +7,6 @@
 6. Continuous play while navigating site
 7. Following playlists/Friending users
 
+* **Bonus**: Podcast
 * **Bonus**: Radio (shuffle play)
 * **Bonus**: Explore Page
