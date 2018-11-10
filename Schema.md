@@ -22,14 +22,12 @@
 | `name`               | string    | not null                       |
 | `artist_id`          | integer   | not null, indexed, foreign key |
 | `album_id`           | integer   | not null, indexed, foreign key |
-| `playlist_id`        | integer   | indexed, foreign key           |
 | `description`        | string    |                                |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `artist_id` references `artists`
 + `album_id` references `albums`
-+ `playlist_id` references `playlists`
 
 + index on `artist_id`
 + index on `album_id`
