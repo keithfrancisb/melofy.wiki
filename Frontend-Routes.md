@@ -65,7 +65,7 @@ The following routes, defined in `App`, will render components to the right of t
     * `PlaylistIndexItem`
 * `/collection/playlists/new`
   * `PlaylistForm`
-* `/collection/tracks`
+* `/collection/songs`
   * `SongIndex`
     * `SongIndexItem`
 * `/collection/albums`
