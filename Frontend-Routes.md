@@ -4,11 +4,11 @@ My components are organized as follows:
 
 * `Root`
   * `App`
-    * `SideBar` (Navigation)
-    * Main Content Component
+    * `NavBar` (Sidebar)
+    * Main Content Show
     * `Footer` (Music Player)
 
-The following routes, defined in `App`, will render components to the right of the `SideBar` and above the `Footer`:
+The following routes, defined in `App`, will render components to the right of the `NavBar` and above the `Footer`:
 
 * `/`
   * `Splash`
