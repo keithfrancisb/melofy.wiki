@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - Shows the user information of the logged in user and the users playlists, saves, and follows
+* `GET /api/users` - Shows the user information of the logged in user and the user's playlists, saves, and follows
 * `POST /api/users` - Sign up
 
 ### `session`
