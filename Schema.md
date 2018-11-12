@@ -31,8 +31,7 @@
 
 + index on `artist_id`
 + index on `album_id`
-+ index on `playlist_id`
-  
+
 ## `artist`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -108,4 +107,18 @@
 + `user_id` references `users`
 + `playlist_id` references `playlists`
 + index on `user_id`
++ index on `playlist_id`
+
+## `playlisted_songs`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `playlist_id`        | integer   | not null, indexed, foreign key |
+| `song_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `song_id` references `songs`
++ `playlist_id` references `playlists`
++ index on `song_id`
 + index on `playlist_id`
