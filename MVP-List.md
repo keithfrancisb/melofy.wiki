@@ -16,15 +16,19 @@
    * Allows the user to search for songs, albums, or artists.
    * Allows the user to search for playlists created by other users.
 
-### 5. Continuous play while navigating the site. (11/22/2018, 1 day)
+### 5. Music Web Player. (11/22/2018, 1 day)
    * Allow for continuous song play while logged in user is navigating through the app.
+   * Allows the user to toggle between pause and play.
+   * Allows the user to skip songs and go to previous songs.
+   * Allows the user to shuffle the current song list they are listening to.
+   * Allows the user to repeat a song list or a specific song.
 
-### 6. Following playlists/users. (11/23/2018, 1 Day)
-   * Allows the user to follow playlists created by other users.
-   * Allows the user to follow other users.
+### 6. Save playlists/songs/artists/albums. (11/23/2018, 1 Day)
+   * Allows the user to save playlists created by other users.
+   * Allows the user to save songs, artists, albums for easy access.
 
 ### 7. A production README (you'll write this later)
 
-* **Bonus**: Podcast
+* **Bonus**: Song Queue
 * **Bonus**: Radio (shuffle play)
 * **Bonus**: Explore Page
