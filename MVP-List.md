@@ -27,7 +27,7 @@
    * Allows the user to save playlists created by other users.
    * Allows the user to save songs, artists, albums for easy access.
 
-### 7. A production README (you'll write this later)
+### 7. A production README
 
 * **Bonus**: Song Queue
 * **Bonus**: Radio (shuffle play)
